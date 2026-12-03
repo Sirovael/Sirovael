@@ -3,5 +3,5 @@
 
 <!-- link buttons go here later -->
 
-<img src="assets/main@2x.png" width="100%" alt="SOVRN">
+<img src="assets/banner.svg" width="100%" alt="SOVRN">
 </div>
