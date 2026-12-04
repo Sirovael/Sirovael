@@ -3,5 +3,4 @@
 
 <!-- link buttons go here later -->
 
-<img src="assets/banner.svg" width="100%" alt="SOVRN">
 </div>
