@@ -1,5 +1,5 @@
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=80d7be8"><img src="assets/hero-light.svg?v=80d7be8" width="100%" alt="Hi, I'm Sirovael"></picture>
+<img src="assets/hero.svg" width="100%" alt="Sirovael, developer from Scotland">
 
 <!-- link buttons go here later -->
 
