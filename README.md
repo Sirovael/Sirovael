@@ -8,4 +8,6 @@
 
 <img src="assets/headphones.svg" width="33.3%" alt="Nothing headphones, run from Linux. Not out yet."><img src="assets/flipper.svg" width="33.3%" alt="Any picture as a Flipper Zero background. Not out yet."><img src="assets/games.svg" width="33.3%" alt="Games: a few of them, all still being built.">
 
-<img src="assets/desktop.svg" width="100%" alt="My desktop: Arch Linux, Hyprland, Serpantinum, fish and Neovim. Every colour comes from the wallpaper, and this page took them too.">
+<a href="https://serpantinum.dev"><img src="assets/desktop.svg" width="100%" alt="My desktop: Arch Linux, Hyprland, Serpantinum, fish and Neovim. Every colour comes from the wallpaper, and this page took them too."></a>
+
+<a href="https://serpantinum.dev"><img src="assets/serpantinum.svg" width="50%" alt="Serpantinum, the shell my desktop runs on"></a><a href="https://github.com/ilyamiro"><img src="assets/ilyamiro.svg" width="50%" alt="Props to ilyamiro for making Serpantinum"></a>
